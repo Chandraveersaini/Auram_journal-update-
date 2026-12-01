@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
-  "notes": "1. Email & Username Login with Cloud Auto-Sync\n2. Trading-style Daily Score Graph in Analytics\n3. Fresh clean start & upgraded UI",
-  "apkUrl": "https://github.com/Chandraveersaini/Auram_journal-update-/releases/download/v1.1/Aurum.journal_2.apk"
+  "version": "1.2",
+  "notes": "What's new in v1.2:\n• Live Leaderboard (Global Top 25 & Top 3 Podium)\n• Permanent Account Deletion & Reset Password in Manage tab\n• Auto-updating cloud app (no more manual APK downloads in future!)",
+  "apkUrl": "https://github.com/Chandraveersaini/Auram_journal-update-/releases/download/v1.2/Aurum.journal_5.apk"
 }
